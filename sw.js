@@ -1,5 +1,5 @@
-const CACHE = "moy-ball-v2";
-const FILES = ["./", "index.html", "manifest.json"];
+const CACHE = "moy-ball-v5";
+const FILES = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
